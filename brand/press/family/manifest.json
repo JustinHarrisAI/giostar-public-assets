@@ -1,0 +1,65 @@
+[
+  {
+    "file": "abc-news.png",
+    "name": "ABC News",
+    "alt": "ABC News"
+  },
+  {
+    "file": "fox-news-channel.png",
+    "name": "Fox News Channel",
+    "alt": "Fox News Channel"
+  },
+  {
+    "file": "jama.png",
+    "name": "JAMA",
+    "alt": "JAMA, The Journal of the American Medical Association"
+  },
+  {
+    "file": "nih.png",
+    "name": "NIH",
+    "alt": "NIH, National Institutes of Health"
+  },
+  {
+    "file": "nbc.png",
+    "name": "NBC",
+    "alt": "NBC"
+  },
+  {
+    "file": "nature-publishing-group.png",
+    "name": "Nature Publishing Group",
+    "alt": "Nature Publishing Group"
+  },
+  {
+    "file": "bmc.png",
+    "name": "BMC",
+    "alt": "BMC"
+  },
+  {
+    "file": "le-concierge.png",
+    "name": "Le Concierge",
+    "alt": "Le Concierge Lavish Services",
+    "held": true,
+    "reason": "Round 4 (CEO): medical-travel or concierge-travel partner, not a place the work appeared in."
+  },
+  {
+    "file": "medical-tourism-association.png",
+    "name": "Medical Tourism Association",
+    "alt": "Medical Tourism Association",
+    "held": true,
+    "reason": "Round 4 (CEO): medical-travel or concierge-travel partner, not a place the work appeared in."
+  },
+  {
+    "file": "medical-tourism-corporation.png",
+    "name": "Medical Tourism Corporation",
+    "alt": "Medical Tourism Corporation",
+    "held": true,
+    "reason": "Round 4 (CEO): medical-travel or concierge-travel partner, not a place the work appeared in."
+  },
+  {
+    "file": "bookimed.png",
+    "name": "Bookimed",
+    "alt": "Bookimed",
+    "held": true,
+    "reason": "Round 4 (CEO): medical-travel or concierge-travel partner, not a place the work appeared in."
+  }
+]
